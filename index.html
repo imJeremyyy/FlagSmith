@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flagsmith – Flag Designer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head>
+<body>
+<div id="app">
+<header><b class="logo">🚩 Flagsmith</b><input id="pname" aria-label="Flag name" maxlength="60"><span class="sp"></span><span id="quota"></span><button class="b" id="acct"></button></header>
+<aside id="left">
+<h3>My flags</h3><div id="projs"></div>
+<div class="row"><button class="b p" id="new">+ New flag</button><button class="b" id="impj">Import .json</button></div>
+<h3>Presets</h3><div class="grid" id="pre"></div>
+</aside>
+<main><div id="bar">
+<button class="b" data-add="rect">▭ Rect</button><button class="b" data-add="ellipse">● Circle</button><button class="b" data-add="tri">▲ Triangle</button><button class="b" data-add="star">★ Star</button><button class="b" data-add="cross">✚ Cross</button><button class="b" data-add="moon">☾ Crescent</button><div class="dd"><button class="b" data-add="text">T Text ▾</button><div class="menu" id="fmenu"></div></div><button class="b" data-add="img">▣ Image</button>
+<span class="sp"></span><button class="b" id="undo">↶</button><button class="b" id="redo">↷</button>
+<select id="fmt" style="width:auto"><option value="png1">PNG 1×</option><option value="png2">PNG 2×</option><option value="png4">PNG 4×</option><option value="svg">SVG</option><option value="json">Project (.json)</option></select><button class="b p" id="exp">Export</button>
+</div><div id="stage"><svg id="cv" aria-label="Flag canvas"></svg></div></main>
+<aside id="right">
+<h3>Canvas</h3><div class="grid"><label>Ratio<select id="ratio"></select></label><label>Background<input type="color" id="bg"></label></div>
+<h3>Quick colors</h3><div class="pal" id="pal"></div>
+<h3>Selected layer</h3><div id="props"></div>
+<h3>Layers</h3><div id="layers"></div>
+</aside></div>
+<div id="modal" hidden><div class="card"><button class="x" id="mx" aria-label="Close">✕</button><h2>Account</h2><p class="hint" id="mm"></p>
+<div class="tabs"><button class="b" data-mode="in">Sign in</button><button class="b" data-mode="up">Create account</button></div>
+<label>Email<input id="u" type="email" autocomplete="email"></label><label>Password<input id="pw" type="password" autocomplete="current-password"></label>
+<p class="err" id="err"></p><button class="b p" id="go">Continue</button><p class="hint">Accounts and cloud saves are powered by Supabase.</p></div></div>
+<input type="file" id="fimg" accept="image/*" hidden><input type="file" id="fjson" accept=".json,application/json" hidden><div id="toast"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
