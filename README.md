@@ -57,8 +57,12 @@ Built with **Vite**, **vanilla JavaScript (ES modules)**, and **Supabase**.
 
 ```
 flagsmith/
+├── .github/
+     └── workflows/
+         ├── deploy.yml
+├── readme.md
 ├── index.html                 # Markup only
-├── .env / .env.example        # Supabase configuration
+├── .env                       # Supabase configuration
 ├── supabase/
 │   └── schema.sql             # Table + Row Level Security policies
 └── src/
@@ -157,4 +161,4 @@ Row Level Security policies restrict select, insert, update, and delete to the o
 GITHUB
 © Jeremy 2026
 ### STILL IN ALPHA PRODUCTION
-v0.31.2.2
+v0.31.3.3.1
