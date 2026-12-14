@@ -157,4 +157,4 @@ Row Level Security policies restrict select, insert, update, and delete to the o
 GITHUB
 © Jeremy 2026
 ### STILL IN ALPHA PRODUCTION
-v0.31
+v0.31.1
